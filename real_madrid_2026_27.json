@@ -1,0 +1,188 @@
+{
+  "PlayerData": [
+    {
+      "ID": 1,
+      "Forename": "Thibaut",
+      "Surname": "Courtois",
+      "ImageURL": "https://ui-avatars.com/api/?name=Thibaut+Courtois&size=512&format=png"
+    },
+    {
+      "ID": 2,
+      "Forename": "Andriy",
+      "Surname": "Lunin",
+      "ImageURL": "https://ui-avatars.com/api/?name=Andriy+Lunin&size=512&format=png"
+    },
+    {
+      "ID": 3,
+      "Forename": "Raúl",
+      "Surname": "Asencio",
+      "ImageURL": "https://ui-avatars.com/api/?name=Ra%C3%BAl+Asencio&size=512&format=png"
+    },
+    {
+      "ID": 4,
+      "Forename": "Éder",
+      "Surname": "Militão",
+      "ImageURL": "https://ui-avatars.com/api/?name=%C3%89der+Milit%C3%A3o&size=512&format=png"
+    },
+    {
+      "ID": 5,
+      "Forename": "Dean",
+      "Surname": "Huijsen",
+      "ImageURL": "https://ui-avatars.com/api/?name=Dean+Huijsen&size=512&format=png"
+    },
+    {
+      "ID": 6,
+      "Forename": "Trent",
+      "Surname": "Alexander-Arnold",
+      "ImageURL": "https://ui-avatars.com/api/?name=Trent+Alexander-Arnold&size=512&format=png"
+    },
+    {
+      "ID": 7,
+      "Forename": "Ibrahima",
+      "Surname": "Konaté",
+      "ImageURL": "https://ui-avatars.com/api/?name=Ibrahima+Konat%C3%A9&size=512&format=png"
+    },
+    {
+      "ID": 8,
+      "Forename": "Marc",
+      "Surname": "Cucurella",
+      "ImageURL": "https://ui-avatars.com/api/?name=Marc+Cucurella&size=512&format=png"
+    },
+    {
+      "ID": 9,
+      "Forename": "Álvaro",
+      "Surname": "Carreras",
+      "ImageURL": "https://ui-avatars.com/api/?name=%C3%81lvaro+Carreras&size=512&format=png"
+    },
+    {
+      "ID": 10,
+      "Forename": "Antonio",
+      "Surname": "Rüdiger",
+      "ImageURL": "https://ui-avatars.com/api/?name=Antonio+R%C3%BCdiger&size=512&format=png"
+    },
+    {
+      "ID": 11,
+      "Forename": "Ferland",
+      "Surname": "Mendy",
+      "ImageURL": "https://ui-avatars.com/api/?name=Ferland+Mendy&size=512&format=png"
+    },
+    {
+      "ID": 12,
+      "Forename": "Denzel",
+      "Surname": "Dumfries",
+      "ImageURL": "https://ui-avatars.com/api/?name=Denzel+Dumfries&size=512&format=png"
+    },
+    {
+      "ID": 13,
+      "Forename": "Jude",
+      "Surname": "Bellingham",
+      "ImageURL": "https://ui-avatars.com/api/?name=Jude+Bellingham&size=512&format=png"
+    },
+    {
+      "ID": 14,
+      "Forename": "Eduardo",
+      "Surname": "Camavinga",
+      "ImageURL": "https://ui-avatars.com/api/?name=Eduardo+Camavinga&size=512&format=png"
+    },
+    {
+      "ID": 15,
+      "Forename": "Federico",
+      "Surname": "Valverde",
+      "ImageURL": "https://ui-avatars.com/api/?name=Federico+Valverde&size=512&format=png"
+    },
+    {
+      "ID": 16,
+      "Forename": "Aurélien",
+      "Surname": "Tchouaméni",
+      "ImageURL": "https://ui-avatars.com/api/?name=Aur%C3%A9lien+Tchouam%C3%A9ni&size=512&format=png"
+    },
+    {
+      "ID": 17,
+      "Forename": "Arda",
+      "Surname": "Güler",
+      "ImageURL": "https://ui-avatars.com/api/?name=Arda+G%C3%BCler&size=512&format=png"
+    },
+    {
+      "ID": 18,
+      "Forename": "Bernardo",
+      "Surname": "Silva",
+      "ImageURL": "https://ui-avatars.com/api/?name=Bernardo+Silva&size=512&format=png"
+    },
+    {
+      "ID": 19,
+      "Forename": "Thiago",
+      "Surname": "Pitarch",
+      "ImageURL": "https://ui-avatars.com/api/?name=Thiago+Pitarch&size=512&format=png"
+    },
+    {
+      "ID": 20,
+      "Forename": "Vinícius",
+      "Surname": "Júnior",
+      "ImageURL": "https://ui-avatars.com/api/?name=Vin%C3%ADcius+J%C3%BAnior&size=512&format=png"
+    },
+    {
+      "ID": 21,
+      "Forename": "Endrick",
+      "Surname": "",
+      "ImageURL": "https://ui-avatars.com/api/?name=Endrick&size=512&format=png"
+    },
+    {
+      "ID": 22,
+      "Forename": "Kylian",
+      "Surname": "Mbappé",
+      "ImageURL": "https://ui-avatars.com/api/?name=Kylian+Mbapp%C3%A9&size=512&format=png"
+    },
+    {
+      "ID": 23,
+      "Forename": "Rodrygo",
+      "Surname": "Goes",
+      "ImageURL": "https://ui-avatars.com/api/?name=Rodrygo+Goes&size=512&format=png"
+    },
+    {
+      "ID": 24,
+      "Forename": "Carlos",
+      "Surname": "Espí",
+      "ImageURL": "https://ui-avatars.com/api/?name=Carlos+Esp%C3%AD&size=512&format=png"
+    },
+    {
+      "ID": 25,
+      "Forename": "Brahim",
+      "Surname": "Díaz",
+      "ImageURL": "https://ui-avatars.com/api/?name=Brahim+D%C3%ADaz&size=512&format=png"
+    },
+    {
+      "ID": 26,
+      "Forename": "Yan",
+      "Surname": "Diomande",
+      "ImageURL": "https://ui-avatars.com/api/?name=Yan+Diomande&size=512&format=png"
+    }
+  ],
+  "ClubData": [
+    {
+      "ID": 1,
+      "Name": "Real Madrid CF",
+      "ShortName": "RMA",
+      "ImageURL": "https://upload.wikimedia.org/wikipedia/en/5/56/Real_Madrid_CF.svg"
+    }
+  ],
+  "LeagueData": [
+    {
+      "ID": 28,
+      "Name": "LaLiga",
+      "ImageURL": "https://ui-avatars.com/api/?name=LaLiga&size=512&format=png"
+    }
+  ],
+  "CupData": [
+    {
+      "ID": 2,
+      "Name": "Copa del Rey",
+      "ImageURL": "https://ui-avatars.com/api/?name=Copa+del+Rey&size=512&format=png"
+    }
+  ],
+  "StadiumData": [
+    {
+      "ID": 1,
+      "Name": "Santiago Bernabéu"
+    }
+  ]
+}
